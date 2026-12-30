@@ -1,6 +1,6 @@
 ---
 title: "Digital Shinrin-yoku"
-date: 2025-08-21T10:00:00-04:00
+date: 2026-12-30T10:00:00-04:00
 categories:
   - examples
 tags:
