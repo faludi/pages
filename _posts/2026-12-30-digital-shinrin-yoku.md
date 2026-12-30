@@ -5,6 +5,7 @@ categories:
   - examples
 tags:
   - nature
+  - emptiness
 header:
   teaser: /assets/images/forest-bathe-home/tree-dot-fm.jpg
 excerpt: "Forest bathing (shinrin-yoku) soothes the soul. When you can't make it to nature, have it come to you digitally."
