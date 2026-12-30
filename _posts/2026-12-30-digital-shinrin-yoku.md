@@ -7,7 +7,7 @@ tags:
   - nature
 header:
   teaser: /assets/images/forest-bathe-home/tree-dot-fm.jpg
-excerpt: "Shinrin-yoku forest bathing, home version."
+excerpt: "Forest bathing (shinrin-yoku) soothes the soul. When you can't make it to nature, have it come to you digitally."
 ---
 ![Tree.fm site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/tree-dot-fm.jpg)
 Tree.fm offers forest sounds from around the world.
