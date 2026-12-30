@@ -13,23 +13,23 @@ excerpt: "Forest bathing (shinrin-yoku) soothes the soul. When you can't make it
 Tree.fm offers forest sounds from around the world.
 {: .align-caption}
 
-Some of the most calming technology is also the simplest. Tree.fm and Rainy Mood each do one thing well: they bring the sound of the natural world into your day, wherever you are.
+Some of the most calming technology is also the simplest. Tree.fm and Rainy Mood bring the sound of the natural world into your day, wherever you are. And that's all they do!
 
-[Tree.fm](https://tree.fm) lets you listen to recordings of forests from around the world. Each place has its own character: birds, leaves, distant movement, the small details that make one wilderness feel different from another.
+[Tree.fm](https://tree.fm) lets you listen to recordings of forests from around the world. Each place has its own soundscape: birdsong, wind in the leaves, distant movements, the small details that each wilderness area unique.
 
-![rainymood.com site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/rainy-mood.jpg
+![rainymood.com site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/rainy-mood.jpg)
 Rainy Mood simulates a drizzly day in the wild.
 {: .align-caption}
 
-[Rainy Mood](https://rainymood.com) offers the steady sound of rainfall with natural backgrounds, allowing you to doodle on a foggy window, with all your drawings being temporary. Both offer an unhurried backdrop that can soften the edges of a complex day and help you settle into yourself as a natural person.
+[Rainy Mood](https://rainymood.com) offers the steady sound of rainfall through a window with natural backgrounds. You can run your finger over the fogged-up window, but all of your drawings will be ephemeral. Both sites offer an unhurried backdrop that can soften the edges of a complex day and help you settle into yourself as a natural person.
 
-Both sites have a wabi-sabi quality in their relationship to nature. They don’t polish the outdoors into a perfect soundtrack. Forests shift and rustle; rain falls in an irregular, continuous wash. The sounds carry the feeling of places that are alive and changing, even when we can’t see them.
+Each service provides a wabi-sabi quality in their relationship to nature. They don’t polish the outdoors into a perfect soundtrack. Forests shift and rustle. Rain falls in an irregular, continuous wash. The sounds carry the feeling of places that are alive and changing, even when we can’t see them.
 
 ## Shirin-yoku
 
-In Japan, _shinrin-yoku_ or forest bathing, is time intentionally spent in the woods without a specific objective. One simply walks, smells, listens and connects with nature quietly, making only minimal converstation. Doing this has been proven to be mentally and physically restorative, especially for those most affected by our hectic technological world. These sites can’t replace being outside, but they do offer a small way to bring that attention with you: a moment of gentle forest or soothing rain at your desk, in your hotel room, and especially for windowless apartments. A few minutes of listening and looking can be a gentle antidote to the speed and anxiety of modern life.
+In Japan, _shinrin-yoku_ or forest bathing, is time intentionally spent in the woods without a specific objective. One simply walks, smells, listens and connects with nature quietly, making only minimal converstation. Doing this has been [proven](https://pmc.ncbi.nlm.nih.gov/articles/PMC9665958/) to be mentally and physically restorative, especially for those most affected by our hectic technological world. These sites can’t replace being outside, but they do offer a small way to bring that attention with you: a moment of gentle forest or soothing rain at your desk, in your hotel room, and especially for windowless apartments. A few minutes of listening and looking can be a gentle antidote to the speed and anxiety of modern life.
 
-Their calm comes from how little these sites ask of us. Simply watch, listen, and let the sound fill the space. Wabi-sabi and Zen describe _emptiness_ not as a void, but as open space with potential. These sites provide that kind of emptiness. Natural sounds and images leave room for the mind to slow down and have organic experiences.
+Their calm comes from how little these sites ask of us. Simply watch, listen, and let the sound fill the space. Wabi-sabi and Zen understand _emptiness_ not as a void, but as an open space filled with potential. These sites provide that kind of emptiness. Natural sounds and images make the room your mind needs to slow down and have fulfilling organic experiences.
 
 ## Opportunities
 
