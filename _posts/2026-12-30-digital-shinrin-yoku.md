@@ -1,0 +1,43 @@
+---
+title: "Digital Shinrin-yoku"
+date: 2025-08-21T10:00:00-04:00
+categories:
+  - examples
+tags:
+  - nature
+header:
+  teaser: /assets/images/forest-bathe-home/tree-dot-fm.jpg
+excerpt: "Shinrin-yoku forest bathing, home version."
+---
+![Tree.fm site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/tree-dot-fm.jpg)
+Tree.fm offers forest sounds from around the world.
+{: .align-caption}
+
+Some of the most calming technology is also the simplest. Tree.fm and Rainy Mood each do one thing well: they bring the sound of the natural world into your day, wherever you are.
+
+[Tree.fm](https://tree.fm) lets you listen to recordings of forests from around the world. Each place has its own character: birds, leaves, distant movement, the small details that make one wilderness feel different from another.
+
+![rainymood.com site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/rainy-mood.jpg
+Rainy Mood simulates a drizzly day in the wild.
+{: .align-caption}
+
+[Rainy Mood](https://rainymood.com) offers the steady sound of rainfall with natural backgrounds, allowing you to doodle on a foggy window, with all your drawings being temporary. Both offer an unhurried backdrop that can soften the edges of a complex day and help you settle into yourself as a natural person.
+
+Both sites have a wabi-sabi quality in their relationship to nature. They don’t polish the outdoors into a perfect soundtrack. Forests shift and rustle; rain falls in an irregular, continuous wash. The sounds carry the feeling of places that are alive and changing, even when we can’t see them.
+
+## Shirin-yoku
+
+In Japan, _shinrin-yoku_ or forest bathing, is time intentionally spent in the woods without a specific objective. One simply walks, smells, listens and connects with nature quietly, making only minimal converstation. Doing this has been proven to be mentally and physically restorative, especially for those most affected by our hectic technological world. These sites can’t replace being outside, but they do offer a small way to bring that attention with you: a moment of gentle forest or soothing rain at your desk, in your hotel room, and especially for windowless apartments. A few minutes of listening and looking can be a gentle antidote to the speed and anxiety of modern life.
+
+Their calm comes from how little these sites ask of us. Simply watch, listen, and let the sound fill the space. Wabi-sabi and Zen describe _emptiness_ not as a void, but as open space with potential. These sites provide that kind of emptiness. Natural sounds and images leave room for the mind to slow down and have organic experiences.
+
+## Opportunities
+
+Here's some ideas for other _shinrin-yoku_ sites:
+
+1. Tidal pool — showing the rise and fall from tides nearby, with the sound of waves.
+2. Night garden — evening insects and frogs recorded in different gardens and wetlands.
+3. Cloud watch — a slow-moving view of clouds, with no forecasts, notifications or alerts.
+4. One tree — a camera trained on one tree through the seasons, letting time do the storytelling.
+
+We benefit from taking a little pause to make a simple connection to the living world. When you can't get to a forest, it's lovely to have that calm available whenever you need it.
