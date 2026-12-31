@@ -8,7 +8,7 @@ tags:
   - emptiness
 header:
   teaser: /assets/images/forest-bathe-home/tree-dot-fm.jpg
-excerpt: "Forest bathing (shinrin-yoku) soothes the soul. When you can't make it to nature, have it come to you digitally."
+excerpt: "Forest bathing (shinrin-yoku) soothes the soul. When you can't make it to nature, technology can bring forest to you."
 ---
 [![Tree.fm site]({{ site.url }}{{ site.baseurl }}/assets/images/forest-bathe-home/tree-dot-fm.jpg)](https://tree.fm)
 Tree.fm offers forest sounds from around the world.
