@@ -1,5 +1,5 @@
 ---
-title: "Digital Shinrin-yoku"
+title: "Digital Forest Bathing"
 date: 2026-12-30T10:00:00-04:00
 categories:
   - examples
